@@ -1,0 +1,8 @@
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\bin\Debug\Route_Assignment_2.exe.config
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\bin\Debug\Route_Assignment_2.exe
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\bin\Debug\Route_Assignment_2.pdb
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\obj\Debug\Route_Assignment_2.csproj.AssemblyReference.cache
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\obj\Debug\Route_Assignment_2.csproj.CoreCompileInputs.cache
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\obj\Debug\Route_Assignment_2.exe
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\obj\Debug\Route_Assignment_2.pdb
+E:\Users\el-bostan\source\repos\Route_Assignment_2\Route_Assignment_2\obj\Debug\Route_Assignment_2.exe.config
